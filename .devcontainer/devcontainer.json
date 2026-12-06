@@ -1,5 +1,5 @@
 {
-  "postCreateCommand": ".devcontainer/postCreate.sh"git add .devcontainer/devcontainer.json
+  "postCreateCommand": ".devcontainer/postCreate.sh",
   "name": "Basic Dev Environment",
   "image": "mcr.microsoft.com/devcontainers/base:debian",
   "features": {
